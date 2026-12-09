@@ -48,18 +48,6 @@ export const sampleQuestions: Question[] = [
     },
     {
         id: 2,
-        question: 'Comment votre patrimoine s’est-il principalement constitué ?',
-        weight: 3,
-        options: [
-            { label: 'Grâce à mon entreprise ou à mon activité professionnelle.', archetype: 'createur' },
-            { label: 'Par mes revenus, mon épargne et des placements que je peux structurer.', archetype: 'visionnaire' },
-            { label: 'En construisant progressivement des actifs au fil du temps.', archetype: 'passeur' },
-            { label: 'En recevant ou en reprenant une partie importante d’un patrimoine existant.', archetype: 'continuateur' },
-            { label: 'Je suis encore au début : je constitue mes premières économies.', archetype: 'semeur' }
-        ]
-    },
-    {
-        id: 3,
         question: 'Quelle est la prochaine étape qui vous ressemble le plus ?',
         options: [
             { label: 'Développer mon entreprise tout en renforçant mon patrimoine personnel.', archetype: 'createur' },
@@ -70,19 +58,7 @@ export const sampleQuestions: Question[] = [
         ]
     },
     {
-        id: 4,
-        question: 'Parmi ces situations, laquelle correspond le mieux à vos principaux actifs ?',
-        weight: 2,
-        options: [
-            { label: 'Une part importante est liée à mon entreprise ou à mon activité.', archetype: 'createur' },
-            { label: 'J’ai de l’épargne ou des liquidités à organiser.', archetype: 'visionnaire' },
-            { label: 'Je possède plusieurs biens ou placements constitués au fil du temps.', archetype: 'passeur' },
-            { label: 'Une partie importante vient d’un patrimoine familial reçu ou repris.', archetype: 'continuateur' },
-            { label: 'Je dispose surtout d’un premier capital encore modeste.', archetype: 'semeur' }
-        ]
-    },
-    {
-        id: 5,
+        id: 3,
         question: 'Qu’aimeriez-vous que votre argent vous aide à accomplir en priorité ?',
         options: [
             { label: 'Faire grandir mon entreprise et ce qu’elle me permet de construire.', archetype: 'createur' },
@@ -90,39 +66,6 @@ export const sampleQuestions: Question[] = [
             { label: 'Protéger mes proches et préparer une transmission sereine.', archetype: 'passeur' },
             { label: 'Préserver et faire évoluer le patrimoine dont j’ai la responsabilité.', archetype: 'continuateur' },
             { label: 'Préparer l’avenir en commençant à bâtir une base solide.', archetype: 'semeur' }
-        ]
-    },
-    {
-        id: 6,
-        question: 'Quelle expérience d’investissement vous correspond le mieux ?',
-        options: [
-            { label: 'J’ai surtout investi dans mon entreprise ou mon activité.', archetype: 'createur' },
-            { label: 'J’ai déjà épargné ou placé de l’argent et veux mieux organiser mes choix.', archetype: 'visionnaire' },
-            { label: 'J’ai accumulé des biens ou des placements sur plusieurs années.', archetype: 'passeur' },
-            { label: 'J’apprends à gérer des placements ou des biens reçus ou repris.', archetype: 'continuateur' },
-            { label: 'Je n’ai pas encore investi, ou très peu.', archetype: 'semeur' }
-        ]
-    },
-    {
-        id: 7,
-        question: 'Qu’est-ce qui vous aiderait le plus à avancer ?',
-        options: [
-            { label: 'Réduire ma dépendance à mon entreprise ou à un seul actif.', archetype: 'createur' },
-            { label: 'Clarifier ma stratégie et les prochaines décisions à prendre.', archetype: 'visionnaire' },
-            { label: 'Mettre de l’ordre dans mon patrimoine et préparer la transmission.', archetype: 'passeur' },
-            { label: 'Mieux comprendre les biens reçus et choisir comment les piloter.', archetype: 'continuateur' },
-            { label: 'Savoir par où commencer avec les moyens dont je dispose.', archetype: 'semeur' }
-        ]
-    },
-    {
-        id: 8,
-        question: 'Dans les prochaines années, quelle évolution vous ferait le plus plaisir ?',
-        options: [
-            { label: 'Mon activité prospère et mon patrimoine devient moins concentré.', archetype: 'createur' },
-            { label: 'Mon capital progresse en cohérence avec mes projets.', archetype: 'visionnaire' },
-            { label: 'Mon patrimoine est organisé et prêt à être transmis.', archetype: 'passeur' },
-            { label: 'Je prends des décisions éclairées concernant le patrimoine reçu.', archetype: 'continuateur' },
-            { label: 'J’ai posé des bases régulières pour construire mon avenir financier.', archetype: 'semeur' }
         ]
     }
 ];

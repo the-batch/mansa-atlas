@@ -1198,6 +1198,75 @@
   color: #a8a69f;
 }
 
+.has-quiz .participant-field .participant-phone-input {
+  display: flex;
+  width: 100%;
+  min-height: 50px;
+  border: 1px solid #bca16966;
+  border-radius: 10px;
+  outline: none;
+  background: #ffffff08;
+  color: #f4eee3;
+  color-scheme: dark;
+  font-family: inherit;
+  font-size: 14px;
+  letter-spacing: normal;
+}
+
+.has-quiz .participant-field .participant-phone-input:focus-within {
+  border-color: #d7bd83;
+  box-shadow: 0 0 0 2px #bca16929;
+}
+
+.has-quiz .participant-field .participant-phone-input.is-invalid {
+  border-color: #ff8f80;
+}
+
+.has-quiz .participant-field .participant-phone-input .PhoneInputCountry {
+  margin-left: 13px;
+}
+
+.has-quiz .participant-field .participant-phone-input .PhoneInputCountrySelect {
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.has-quiz .participant-field .participant-phone-input .PhoneInputCountrySelectArrow {
+  border-color: #c9c0b1;
+}
+
+.has-quiz .participant-field .participant-phone-input .PhoneInputInput {
+  min-height: 48px;
+  padding: 0 13px;
+  border: 0;
+  border-radius: inherit;
+  outline: none;
+  background: transparent;
+  box-shadow: none;
+  color: #f4eee3;
+  font: inherit;
+  letter-spacing: normal;
+}
+
+.has-quiz .participant-field .participant-phone-input .PhoneInputInput:focus {
+  border: 0;
+  box-shadow: none;
+}
+
+.has-quiz .participant-field .participant-phone-input .PhoneInputInput::placeholder {
+  color: #a8a69f;
+}
+
+.has-quiz .participant-field .participant-phone-input .PhoneInputCountryIcon {
+  --PhoneInputCountryFlag-height: 20px;
+}
+
+.has-quiz .participant-field .participant-phone-input .PhoneInputInternationalIconGlobe {
+  display: none;
+}
+
 .has-quiz .participant-goals {
   margin: 0;
   padding: 0;

@@ -4,7 +4,7 @@ import { type QcmAnswer } from './qcm.js';
 const requiredText = (label: string) =>
     z.string().trim().min(1, { error: `Veuillez renseigner ${label}.` });
 
-const phonePattern = /^\+?(?=(?:\D*\d){7,}$)[0-9\s().-]{7,20}$/;
+const phonePattern = /^\+[1-9]\d{6,14}$/;
 const archetypeOptions = [
     'createur',
     'visionnaire',
@@ -18,7 +18,7 @@ export const participantSchema = z.object({
     lastName: requiredText('votre nom'),
     phone: z.string().trim()
         .min(1, { error: 'Veuillez renseigner votre numéro de téléphone.' })
-        .regex(phonePattern, { error: 'Veuillez saisir un numéro de téléphone valide.' }),
+        .regex(phonePattern, { error: 'Veuillez saisir un numéro de téléphone valide avec indicatif international.' }),
     email: requiredText('votre adresse e-mail').pipe(
         z.email({ error: 'Veuillez saisir une adresse e-mail valide.' })
     )

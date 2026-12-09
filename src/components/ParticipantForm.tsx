@@ -1,5 +1,9 @@
 import { type FormEvent, useState } from 'react';
 import { m } from 'framer-motion';
+import PhoneInput from 'react-phone-number-input';
+import phoneFlags from 'react-phone-number-input/flags';
+import phoneInputFrenchLabels from 'react-phone-number-input/locale/fr';
+import 'react-phone-number-input/style.css';
 import { participantSchema, type ParticipantDetails } from '../types/participant';
 
 interface ParticipantFormProps {
@@ -100,7 +104,21 @@ export const ParticipantForm = ({ onSubmit }: ParticipantFormProps) => {
                     </label>
                     <label className="participant-field">
                         <span>Numéro de téléphone (obligatoire)</span>
-                        <input aria-required="true" autoComplete="tel" name="phone" onChange={(event) => updateField('phone', event.target.value)} required type="tel" value={details.phone} {...validationProps('phone')} />
+                        <PhoneInput
+                            aria-describedby={errors.phone ? 'phone-error' : undefined}
+                            aria-invalid={Boolean(errors.phone)}
+                            aria-required="true"
+                            autoComplete="tel"
+                            className={`participant-phone-input${errors.phone ? ' is-invalid' : ''}`}
+                            flags={phoneFlags}
+                            international
+                            labels={{ ...phoneInputFrenchLabels, country: 'Indicatif du pays' }}
+                            name="phone"
+                            onChange={(value) => updateField('phone', value ?? '')}
+                            placeholder="Numéro avec indicatif"
+                            required
+                            value={details.phone || undefined}
+                        />
                         {fieldError('phone')}
                     </label>
                     <label className="participant-field participant-field-full">

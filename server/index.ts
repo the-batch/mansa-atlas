@@ -12,6 +12,7 @@ import {
     type ParticipantResult
 } from '../src/types/participant.js';
 import { type Archetype, type QcmAnswer } from '../src/types/qcm.js';
+import { captureLeadInCrm } from './crm.js';
 import { createReportPdf } from './report.js';
 
 const projectRoot = resolve(fileURLToPath(new URL('../../', import.meta.url)));
@@ -20,8 +21,6 @@ const distDirectory = resolve(projectRoot, 'dist');
 const isDevelopment = process.argv.includes('--dev');
 const port = Number(process.env.PORT ?? 3000);
 const maxRequestSize = 16 * 1024;
-const crmLeadCaptureUrl = 'https://crm.mansacapital.com/api/v1/LeadCapture/448f97e9312246cb5e3670ab55f0ca23';
-
 const csvFields = [
     ['Prénoms', 'firstName'],
     ['Nom', 'lastName'],
@@ -367,16 +366,7 @@ async function captureCrmLead(request: IncomingMessage, response: ServerResponse
     }
 
     try {
-        const crmResponse = await fetch(crmLeadCaptureUrl, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-                firstName: parsed.data.firstName,
-                lastName: parsed.data.lastName,
-                emailAddress: parsed.data.email,
-                phoneNumber: parsed.data.phone
-            })
-        });
+        const crmResponse = await captureLeadInCrm(parsed.data);
 
         if (!crmResponse.ok) {
             console.error(`CRM lead capture failed (HTTP ${crmResponse.status}).`);
